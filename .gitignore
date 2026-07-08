@@ -1,0 +1,54 @@
+# Large data files
+*.rds
+*.RData
+*.tar
+*.tar.gz
+*.gz
+*.h5
+*.h5ad
+*.loom
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.fq.gz
+
+# Raw data directories
+data/raw/
+data/processed/
+data/external/
+
+# Intermediate output
+output/
+cache/
+tmp/
+temp/
+
+# Large documents
+*.docx
+*.pptx
+*.xlsx
+
+# PDF figures (use PNG instead)
+figures/*.pdf
+*.pdf
+
+# R temp files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+nohup.out

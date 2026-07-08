@@ -1,0 +1,16 @@
+"gene","direction","drug","max_phase","PE_rationale","n_UP","n_DOWN","priority"
+"ITGB1","UP","Volociximab",2,"ITGB1 UP: promotes fibrosis and impaired EVT invasion",203,194,1191
+"EGFR","UP","Erlotinib/Gefitinib",4,"EGFR UP in STB: disrupts placental development",93,34,635
+"CD44","UP","Hyaluronate/CD44 antibody",2,"CD44 UP in dM/dNK: promotes immune cell activation",92,96,564
+"S100A8","DOWN","Paquinimod",2,"S100A8 DOWN: impaired neutrophil-immune crosstalk",2,161,489
+"S100A9","DOWN","Paquinimod",2,"S100A9 DOWN: impaired alarmin signaling",10,135,435
+"FN1","UP","Natalizumab/RGD peptides",2,"FN1 UP in EVT→immune: drives pro-inflammatory ECM remodeling",113,31,432
+"PLAUR","UP","Upamostat (WX-671)",2,"PLAUR/uPAR UP: disrupts trophoblast invasion signaling",11,68,237
+"INSR","UP","Metformin",4,"INSR UP target: NAMPT-INSR metabolic-vascular axis in PE",36,8,220
+"MIF","DOWN","ISO-1",1,"MIF DOWN: loss of immunomodulation at MFI",83,26,218
+"NAMPT","UP","FK866/Daporinad",2,"NAMPT UP in Neutrophil/dM→Endo: drives endothelial dysfunction",25,26,153
+"CD74","DOWN","Anti-CD74 antibody (Milatuzumab)",2,"MIF-CD74 DOWN: impaired macrophage regulatory signaling",23,20,129
+"TIMP1","DOWN","Recombinant TIMP-1",1,"TIMP1 DOWN: uncontrolled MMP-driven ECM degradation",10,22,64
+"FPR1","DOWN","Annexin A1 peptides",1,"FPR1 DOWN (EVT→dS): loss of lipoxin anti-inflammatory resolution",4,11,30
+"PECAM1","DOWN","CD31-Fc peptide",1,"PECAM1 DOWN: endothelial junction disruption",4,10,28
+"DCN","UP","Decorin protein",2,"DCN UP in STB: may suppress EVT invasion via EGFR",0,8,24
